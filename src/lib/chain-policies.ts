@@ -188,7 +188,7 @@ const ROSAS_THAI_SOURCE =
 const BANANA_TREE_SOURCE = "https://bananatree.co.uk/service-charge-policy";
 const IVY_COLLECTION_SOURCE = "https://ivycollection.com/tipping-policy/";
 const BROWNS_SOURCE =
-  "https://www.browns-restaurants.co.uk/restaurants/northwest/manchester/lunch-early-evening";
+  "https://www.browns-restaurants.co.uk/content/dam/browns/pdf/2024/dn24/dn24/browns-gf-lunch-pb4.pdf";
 const ALL_BAR_ONE_SOURCE =
   "https://www.allbarone.co.uk/content/dam/all-bar-one/pdf/2025/ln25/mainmenu-eng-pb4-o2.pdf";
 const COSY_CLUB_SOURCE =

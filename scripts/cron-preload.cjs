@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports -- CommonJS preload script, require() is required here */
 // Lets scripts/run-cron.mts load server code outside Next.js: the
 // "server-only" guard package is swapped for an empty module.
 const Module = require("node:module");
